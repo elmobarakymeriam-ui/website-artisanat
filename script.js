@@ -2,6 +2,7 @@
 // mais ce fichier gère le comportement de démonstration du site.
 
 document.addEventListener("DOMContentLoaded", () => {
+  window.dataLayer = window.dataLayer || [];
   const form = document.getElementById("form-contact");
   const success = document.getElementById("form-success");
 
