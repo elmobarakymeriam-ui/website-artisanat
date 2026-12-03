@@ -18,6 +18,12 @@ document.addEventListener("DOMContentLoaded", () => {
   // Le déclencheur GTM "Soumission de formulaire" peut néanmoins observer le submit.
   form.addEventListener("submit", (event) => {
     event.preventDefault();
+    window.dataLayer = window.dataLayer || [];
+window.dataLayer.push({
+  event: "generate_lead",
+  lead_source: "formulaire_contact",
+  form_id: "form-contact"
+});
     success.hidden = false;
     form.reset();
   });
